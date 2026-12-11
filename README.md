@@ -11,7 +11,7 @@ This project was created to practice working with the **Fetch API** and handling
 
 ## 🔗 Live Demo
 
-[View Live Demo](YOUR-LIVE-DEMO-LINK)
+[View Live Demo](https://melinajodt.github.io/little-care-babysitter/)
 
 ## ✨ Features
 
